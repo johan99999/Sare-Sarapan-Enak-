@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sarapan Enak menyediakan kue pagi premium, fresh, higienis, dan siap dikirim untuk keluarga, kantor, rapat, dan acara."
+    />
+    <title>Sarapan Enak | Kue Pagi Premium Fresh Setiap Hari</title>
+    <link rel="preload" as="image" href="assets/hero-sarapan-enak.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#beranda" aria-label="Sarapan Enak">
+        <span class="brand__mark">SE</span>
+        <span class="brand__copy">
+          <strong>Sarapan Enak</strong>
+          <small>Kue pagi fresh setiap hari</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" data-nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#menu">Menu</a>
+        <a href="#paket">Paket</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          class="btn btn--ghost header-actions__wa"
+          href="https://wa.me/6285175432213?text=Halo%20Sarapan%20Enak,%20saya%20ingin%20bertanya%20tentang%20menu%20kue%20pagi."
+          target="_blank"
+          rel="noreferrer"
+        >
+          <i data-lucide="message-circle" aria-hidden="true"></i>
+          WhatsApp
+        </a>
+        <button class="icon-btn cart-button" type="button" data-cart-toggle aria-label="Buka keranjang">
+          <i data-lucide="shopping-bag" aria-hidden="true"></i>
+          <span class="cart-button__count" data-cart-count>0</span>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-menu-toggle aria-label="Buka menu">
+          <i data-lucide="menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="beranda" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <p class="eyebrow">Fresh dari dapur sejak subuh</p>
+          <h1 id="hero-title">Sarapan Enak</h1>
+          <p class="hero__lead">
+            Kue pagi premium untuk keluarga, rapat kantor, hantaran, dan acara. Dibuat harian
+            dengan bahan pilihan, rasa familiar, dan kemasan yang rapi.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#menu">
+              <i data-lucide="utensils" aria-hidden="true"></i>
+              Pilih Menu
+            </a>
+            <button class="btn btn--light" type="button" data-cart-toggle>
+              <i data-lucide="shopping-cart" aria-hidden="true"></i>
+              Lihat Keranjang
+            </button>
+          </div>
+          <dl class="hero__facts" aria-label="Ringkasan layanan">
+            <div>
+              <dt>04:00</dt>
+              <dd>Mulai produksi</dd>
+            </div>
+            <div>
+              <dt>H-1</dt>
+              <dd>Reservasi aman</dd>
+            </div>
+            <div>
+              <dt>100%</dt>
+              <dd>Tanpa pengawet</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="proof-band" aria-label="Kepercayaan pelanggan">
+        <div class="proof-band__item">
+          <strong>500+ box</strong>
+          <span>dikirim setiap bulan</span>
+        </div>
+        <div class="proof-band__item">
+          <strong>4.9/5</strong>
+          <span>rating pelanggan</span>
+        </div>
+        <div class="proof-band__item">
+          <strong>05:30 WIB</strong>
+          <span>jadwal kirim pagi</span>
+        </div>
+      </section>
+
+      <section class="section section--menu" id="menu">
+        <div class="section__header">
+          <p class="eyebrow">Menu favorit</p>
+          <h2>Aneka kue pagi yang siap jadi andalan</h2>
+          <p>
+            Pilih satuan untuk kebutuhan harian atau gabungkan beberapa menu ke dalam paket.
+            Harga transparan, pesanan langsung tersusun ke WhatsApp.
+          </p>
+        </div>
+
+        <div class="category-bar" id="categoryFilters" aria-label="Filter kategori menu"></div>
+        <div class="menu-grid" id="productGrid"></div>
+      </section>
+
+      <section class="section section--split" id="paket">
+        <div class="section__header section__header--left">
+          <p class="eyebrow">Paket hemat</p>
+          <h2>Pilihan paket untuk kantor, keluarga, dan acara</h2>
+          <p>
+            Cocok untuk rapat pagi, arisan, syukuran, atau stok sarapan rumah. Semua paket bisa
+            disesuaikan komposisi menunya saat admin mengonfirmasi pesanan.
+          </p>
+        </div>
+        <div class="package-grid" id="packageGrid"></div>
+      </section>
+
+      <section class="section section--quality" id="keunggulan">
+        <div class="section__header">
+          <p class="eyebrow">Kenapa dipilih</p>
+          <h2>Rapi dari dapur sampai meja Anda</h2>
+        </div>
+
+        <div class="quality-grid">
+          <article class="quality-card">
+            <i data-lucide="leaf" aria-hidden="true"></i>
+            <h3>Bahan harian</h3>
+            <p>Adonan dibuat berdasarkan pesanan agar tekstur tetap lembut dan rasa tetap segar.</p>
+          </article>
+          <article class="quality-card">
+            <i data-lucide="shield-check" aria-hidden="true"></i>
+            <h3>Dapur higienis</h3>
+            <p>Proses produksi tertata, bersih, dan dikemas satuan agar mudah disajikan.</p>
+          </article>
+          <article class="quality-card">
+            <i data-lucide="clock-3" aria-hidden="true"></i>
+            <h3>Kirim pagi</h3>
+            <p>Jadwal pengiriman disusun lebih awal supaya pesanan tiba sebelum aktivitas dimulai.</p>
+          </article>
+          <article class="quality-card">
+            <i data-lucide="package-check" aria-hidden="true"></i>
+            <h3>Siap acara</h3>
+            <p>Pilihan box dan label bisa dirapikan untuk rapat, hantaran, atau acara keluarga.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--testimonials">
+        <div class="section__header section__header--left">
+          <p class="eyebrow">Kata pelanggan</p>
+          <h2>Dipercaya untuk pagi yang sibuk</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <figure class="testimonial-card">
+            <blockquote>
+              "Lemper dan risolesnya selalu datang hangat. Untuk briefing Senin pagi, tim kami
+              tinggal buka box dan langsung siap disajikan."
+            </blockquote>
+            <figcaption>
+              <strong>Rina Anggraeni</strong>
+              <span>Office Manager</span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial-card">
+            <blockquote>
+              "Saya pesan paket syukuran, komposisinya rapi dan tidak terlalu manis. Tamu banyak
+              yang tanya belinya di mana."
+            </blockquote>
+            <figcaption>
+              <strong>Dewi Lestari</strong>
+              <span>Pelanggan keluarga</span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial-card">
+            <blockquote>
+              "Admin responsif, jumlah pesanan jelas, dan pengiriman pagi tepat. Cocok untuk acara
+              kantor yang butuh praktis."
+            </blockquote>
+            <figcaption>
+              <strong>Bagas Pratama</strong>
+              <span>Event coordinator</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section--faq" id="faq">
+        <div class="section__header">
+          <p class="eyebrow">FAQ</p>
+          <h2>Pertanyaan yang sering diajukan</h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <button class="faq-item__button" type="button" data-faq>
+              <span>Berapa minimal pemesanan?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-item__panel">
+              Minimal pesanan satuan Rp 30.000 belum termasuk ongkos kirim. Untuk paket, Anda bisa
+              langsung memilih pilihan yang tersedia.
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-item__button" type="button" data-faq>
+              <span>Kapan batas order untuk pengiriman pagi?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-item__panel">
+              Pemesanan paling aman dilakukan H-1 sebelum pukul 18:00 WIB agar dapur dapat
+              menyiapkan bahan dan rute kurir.
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-item__button" type="button" data-faq>
+              <span>Apakah bisa request isi paket?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-item__panel">
+              Bisa. Setelah pesanan masuk ke WhatsApp, admin akan membantu menyesuaikan komposisi
+              sesuai stok, jumlah, dan kebutuhan acara.
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-item__button" type="button" data-faq>
+              <span>Bagaimana metode pembayaran?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-item__panel">
+              Pembayaran dapat dilakukan melalui transfer bank atau dompet digital setelah admin
+              mengonfirmasi total pesanan dan ongkos kirim.
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div>
+          <p class="eyebrow">Siap dipesan</p>
+          <h2>Atur sarapan besok pagi tanpa repot.</h2>
+        </div>
+        <a
+          class="btn btn--primary"
+          href="https://wa.me/6285175432213?text=Halo%20Sarapan%20Enak,%20saya%20ingin%20konsultasi%20pesanan%20kue%20pagi."
+          target="_blank"
+          rel="noreferrer"
+        >
+          <i data-lucide="send" aria-hidden="true"></i>
+          Konsultasi Pesanan
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Sarapan Enak</strong>
+        <p>Kue pagi premium, fresh, dan higienis untuk kebutuhan harian maupun acara.</p>
+      </div>
+      <div>
+        <span>WhatsApp: 085175432213</span>
+        <span>Jam layanan: 06:00 - 15:00 WIB</span>
+        <span>Dapur utama: Jakarta</span>
+      </div>
+      <small>&copy; 2026 Sarapan Enak. Semua hak dilindungi.</small>
+    </footer>
+
+    <div class="drawer-backdrop" data-cart-backdrop></div>
+    <aside class="cart-drawer" data-cart-drawer aria-hidden="true" aria-label="Keranjang belanja">
+      <div class="cart-drawer__header">
+        <div>
+          <p class="eyebrow">Pesanan</p>
+          <h2>Keranjang</h2>
+        </div>
+        <button class="icon-btn" type="button" data-cart-close aria-label="Tutup keranjang">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="cart-drawer__list" data-cart-list></div>
+      <div class="cart-drawer__footer">
+        <div class="cart-total">
+          <span>Total sementara</span>
+          <strong data-cart-total>Rp 0</strong>
+        </div>
+        <p>Belum termasuk ongkos kirim. Admin akan mengonfirmasi stok, jadwal, dan biaya kirim.</p>
+        <button class="btn btn--primary btn--full" type="button" data-checkout disabled>
+          <i data-lucide="message-circle" aria-hidden="true"></i>
+          Kirim ke WhatsApp
+        </button>
+      </div>
+    </aside>
+  </body>
+</html>
